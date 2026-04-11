@@ -31,18 +31,14 @@ const data = [
       },
 
       {
-        day: "20 апр",
-        events: [
-          createEvent("Ocean Park", {
-            mapUrl: "https://maps.google.com/?q=Ocean+Park+Hong+Kong"
-          }),
-          createEvent("Панды"),
-          createEvent("Шоу"),
-          createEvent("Jumbo Restaurant", {
-            mapUrl: "https://maps.google.com/?q=Jumbo+Floating+Restaurant+Hong+Kong"
-          })
-        ]
-      },
+  day: "20 апр",
+  events: [
+    createEvent("Ocean Park", {
+      mapUrl: "https://maps.google.com/?q=Ocean+Park+Hong+Kong",
+      image: "./assets/images/panda.png"
+    })
+  ]
+},
 
       {
         day: "21 апр",
