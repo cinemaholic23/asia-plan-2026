@@ -51,7 +51,8 @@ const data = [
       image: "./assets/images/big-buddha.png"
     }),
     createEvent("Деревня Sam Tung Uk", {
-      mapUrl: "https://maps.google.com/?q=Sam+Tung+Uk+Museum+Hong+Kong"
+      mapUrl: "https://maps.google.com/?q=Sam+Tung+Uk+Museum+Hong+Kong",
+      image: "./assets/images/sam-tung-uk.png"
     }),
     createEvent("Монастырь Ching Chung Koon", {
       mapUrl: "https://maps.google.com/?q=Ching+Chung+Koon+Hong+Kong"
