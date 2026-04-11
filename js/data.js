@@ -43,7 +43,8 @@ const data = [
       image: "./assets/images/cable-cars.png"
     }),
     createEvent("Монастырь По Лин", {
-      mapUrl: "https://maps.google.com/?q=Po+Lin+Monastery+Hong+Kong"
+      mapUrl: "https://maps.google.com/?q=Po+Lin+Monastery+Hong+Kong",
+      image: "./assets/images/po-lin-monastery.png"
     }),
     createEvent("Большой Будда", {
       mapUrl: "https://maps.google.com/?q=Tian+Tan+Buddha+Hong+Kong"
