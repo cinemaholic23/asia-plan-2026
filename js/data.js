@@ -35,23 +35,27 @@ const data = [
           })
         ]
       },
+      
       {
-        day: "21 апр",
-        events: [
-          createEvent("Лантау", {
-            mapUrl: "https://maps.google.com/?q=Lantau+Island+Hong+Kong"
-          }),
-          createEvent("Большой Будда", {
-            mapUrl: "https://maps.google.com/?q=Tian+Tan+Buddha+Hong+Kong"
-          }),
-          createEvent("Ngong Ping", {
-            mapUrl: "https://maps.google.com/?q=Ngong+Ping+360+Hong+Kong"
-          }),
-          createEvent("Храм", {
-            mapUrl: "https://maps.google.com/?q=Po+Lin+Monastery+Hong+Kong"
-          })
-        ]
-      },
+  day: "21 апр",
+  events: [
+    createEvent("Канатная дорога Ngong Ping 360", {
+      mapUrl: "https://maps.google.com/?q=Ngong+Ping+360+Cable+Car+Hong+Kong"
+    }),
+    createEvent("Монастырь По Лин", {
+      mapUrl: "https://maps.google.com/?q=Po+Lin+Monastery+Hong+Kong"
+    }),
+    createEvent("Большой Будда", {
+      mapUrl: "https://maps.google.com/?q=Tian+Tan+Buddha+Hong+Kong"
+    }),
+    createEvent("Деревня Sam Tung Uk", {
+      mapUrl: "https://maps.google.com/?q=Sam+Tung+Uk+Museum+Hong+Kong"
+    }),
+    createEvent("Монастырь Ching Chung Koon", {
+      mapUrl: "https://maps.google.com/?q=Ching+Chung+Koon+Hong+Kong"
+    })
+  ]
+},
       {
         day: "22 апр",
         events: [
