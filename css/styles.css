@@ -182,14 +182,6 @@ body {
   box-shadow: var(--shadow-sm);
 }
 
-.event-card-link,
-.event-card-link:visited,
-.event-card-link:hover,
-.event-card-link:active {
-  color: inherit;
-  text-decoration: none;
-}
-
 .event-thumb {
   width: 72px;
   height: 72px;
@@ -225,4 +217,12 @@ body {
   gap: var(--space-3);
   flex: 1;
   min-width: 0;
+}
+
+a.event-card-link,
+a.event-card-link:visited,
+a.event-card-link:hover,
+a.event-card-link:active {
+  color: inherit !important;
+  text-decoration: none !important;
 }
