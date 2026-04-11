@@ -55,7 +55,8 @@ const data = [
       image: "./assets/images/sam-tung-uk.png"
     }),
     createEvent("Монастырь Ching Chung Koon", {
-      mapUrl: "https://maps.google.com/?q=Ching+Chung+Koon+Hong+Kong"
+      mapUrl: "https://maps.google.com/?q=Ching+Chung+Koon+Hong+Kong",
+      image: "./assets/images/bonsai.png"
     })
   ]
 },
