@@ -11,35 +11,30 @@ const data = [
         events: [
           createEvent("Трамвай в центре", {
             image: "./assets/images/tram.png"
-                    } ),
-
+          }),
           createEvent("Пик Виктория", {
             mapUrl: "https://maps.app.goo.gl/WN9p6oFii3vN6ew38",
             image: "./assets/images/the-peak.png"
           }),
-
           createEvent("Авеню звёзд", {
             mapUrl: "https://maps.google.com/?q=Avenue+of+Stars+Hong+Kong",
             image: "./assets/images/avenue-of-stars.png"
           }),
-
           createEvent("Кораблик через залив", {
             mapUrl: "https://maps.google.com/?q=Star+Ferry+Hong+Kong",
             image: "./assets/images/harbour.png"
           })
         ]
       },
-
       {
-  day: "20 апр",
-  events: [
-    createEvent("Ocean Park", {
-      mapUrl: "https://maps.google.com/?q=Ocean+Park+Hong+Kong",
-      image: "./assets/images/panda.png"
-    })
-  ]
-},
-
+        day: "20 апр",
+        events: [
+          createEvent("Ocean Park", {
+            mapUrl: "https://maps.google.com/?q=Ocean+Park+Hong+Kong",
+            image: "./assets/images/panda.png"
+          })
+        ]
+      },
       {
         day: "21 апр",
         events: [
@@ -57,7 +52,6 @@ const data = [
           })
         ]
       },
-
       {
         day: "22 апр",
         events: [
