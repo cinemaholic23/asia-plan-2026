@@ -11,17 +11,17 @@ const data = [
         events: [
           createEvent("Трамвай в центре"),
 
-          createEvent("Victoria Peak", {
+          createEvent("Пик Виктория", {
             mapUrl: "https://maps.app.goo.gl/WN9p6oFii3vN6ew38",
             image: "https://fs.tonkosti.ru/1n/fu/1nful3zbbrtwsw40cwg8cg8s8.jpg"
           }),
 
-          createEvent("Avenue of Stars", {
+          createEvent("Авеню звёзд", {
             mapUrl: "https://maps.google.com/?q=Avenue+of+Stars+Hong+Kong",
             image: "https://media.cnn.com/api/v1/images/stellar/prod/190130185055-aos-night-view-1.jpg?q=w_1600,h_900,x_0,y_0,c_fill"
           }),
 
-          createEvent("Кораблик через залив Виктория", {
+          createEvent("Кораблик через залив", {
             mapUrl: "https://maps.google.com/?q=Star+Ferry+Hong+Kong"
           })
         ]
