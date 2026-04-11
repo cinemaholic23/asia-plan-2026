@@ -177,7 +177,8 @@ body {
   align-items: center;
   gap: var(--space-3);
   background: #fff;
-  padding: var(--space-2);
+  padding-left: var(--space-2);
+  padding-right: var(--space-3);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
 }
