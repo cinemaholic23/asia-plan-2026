@@ -59,14 +59,8 @@ const data = [
       image: "./assets/images/bonsai.png"
     })
   ]
-},
-      {
-        day: "22 апр",
-        events: [
-          createEvent("Завтрак"),
-          createEvent("Вылет в Осаку")
-        ]
-      }
+}
+      
     ]
   }
 ];
