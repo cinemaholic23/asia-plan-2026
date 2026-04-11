@@ -18,7 +18,7 @@ const data = [
 
           createEvent("Авеню звёзд", {
             mapUrl: "https://maps.google.com/?q=Avenue+of+Stars+Hong+Kong",
-            image: "./assets/images/avenue-of-stars.jpg"
+            image: "./assets/images/avenue-of-stars.png"
           }),
 
           createEvent("Кораблик через залив", {
