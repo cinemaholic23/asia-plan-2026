@@ -153,7 +153,7 @@ body {
   position: absolute;
   left: calc(var(--step-col)/2);
   top: 50px;
-  bottom: -24px;
+  bottom: -20px;
   width: 2px;
   background: var(--color-border);
 }
