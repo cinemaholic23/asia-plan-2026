@@ -24,7 +24,8 @@ const data = [
           }),
 
           createEvent("Кораблик через залив", {
-            mapUrl: "https://maps.google.com/?q=Star+Ferry+Hong+Kong"
+            mapUrl: "https://maps.google.com/?q=Star+Ferry+Hong+Kong",
+            image: "./assets/images/harbour.png"
           })
         ]
       },
