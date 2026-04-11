@@ -183,6 +183,8 @@ body {
 }
 
 .event-card--link {
+  text-decoration: none;
+  color: inherit;
   padding-right: var(--space-4);
 }
 
