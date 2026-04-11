@@ -13,7 +13,7 @@ const data = [
 
           createEvent("Пик Виктория", {
             mapUrl: "https://maps.app.goo.gl/WN9p6oFii3vN6ew38",
-            image: "https://fs.tonkosti.ru/1n/fu/1nful3zbbrtwsw40cwg8cg8s8.jpg"
+            image: "./assets/images/the-peak.png"
           }),
 
           createEvent("Авеню звёзд", {
