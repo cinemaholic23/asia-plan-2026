@@ -9,7 +9,9 @@ const data = [
       {
         day: "19 апр",
         events: [
-          createEvent("Трамвай в центре"),
+          createEvent("Трамвай в центре", {
+            image: "./assets/images/tram.png"
+                    } ),
 
           createEvent("Пик Виктория", {
             mapUrl: "https://maps.app.goo.gl/WN9p6oFii3vN6ew38",
