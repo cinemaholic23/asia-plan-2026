@@ -47,7 +47,8 @@ const data = [
       image: "./assets/images/po-lin-monastery.png"
     }),
     createEvent("Большой Будда", {
-      mapUrl: "https://maps.google.com/?q=Tian+Tan+Buddha+Hong+Kong"
+      mapUrl: "https://maps.google.com/?q=Tian+Tan+Buddha+Hong+Kong",
+      image: "./assets/images/big-buddha.png"
     }),
     createEvent("Деревня Sam Tung Uk", {
       mapUrl: "https://maps.google.com/?q=Sam+Tung+Uk+Museum+Hong+Kong"
