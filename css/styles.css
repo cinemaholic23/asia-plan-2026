@@ -182,10 +182,12 @@ body {
   box-shadow: var(--shadow-sm);
 }
 
-.event-card--link {
-  text-decoration: none;
+.event-card-link,
+.event-card-link:visited,
+.event-card-link:hover,
+.event-card-link:active {
   color: inherit;
-  padding-right: var(--space-4);
+  text-decoration: none;
 }
 
 .event-thumb {
