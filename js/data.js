@@ -40,7 +40,7 @@ const data = [
   day: "21 апр",
   events: [
     createEvent("Канатная дорога Ngong Ping 360", {
-      mapUrl: "https://maps.google.com/?q=Ngong+Ping+360+Cable+Car+Hong+Kong"
+      image: "./assets/images/cable-cars.png"
     }),
     createEvent("Монастырь По Лин", {
       mapUrl: "https://maps.google.com/?q=Po+Lin+Monastery+Hong+Kong"
