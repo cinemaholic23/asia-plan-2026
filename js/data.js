@@ -165,4 +165,54 @@ const data = [
     }
   ]
 }
-];
+,
+{
+  city: "Токио",
+  hotels: [
+    {
+      hotel: "Ginza Capital Hotel Moegi",
+      date: "25 апр – 2 мая",
+      address: "3-chōme-7-2 Tsukiji",
+      image: "https://ak-d.tripcdn.com/images/0226b12000arauuwu8D6F_W_1280_853_R5.jpg?proc=watermark/image_trip1,l_ne,x_16,y_16,w_67,h_16;digimark/t_image,logo_tripbinary;ignoredefaultwm,1A8F",
+      days: [
+        {
+          day: "28 апр",
+          events: [
+            createEvent("Прогулка по Ginza", {
+              mapUrl: "https://maps.google.com/?q=Ginza+Tokyo"
+            })
+          ]
+        },
+        {
+          day: "29 апр",
+          events: [
+            createEvent("Национальный центр искусств", {
+              mapUrl: "https://maps.google.com/?q=The+National+Art+Center+Tokyo"
+            })
+          ]
+        },
+        {
+          day: "30 апр",
+          events: [
+            createEvent("Shibuya Sky", {
+              mapUrl: "https://maps.google.com/?q=Shibuya+Sky+Tokyo"
+            }),
+            createEvent("Шоппинг")
+          ]
+        },
+        {
+          day: "1 мая",
+          events: [
+            createEvent("Поездка в Камакура", {
+              mapUrl: "https://maps.google.com/?q=Kamakura+Japan"
+            })
+          ]
+        },
+        {
+          day: "2 мая",
+          events: []
+        }
+      ]
+    }
+  ]
+}];
