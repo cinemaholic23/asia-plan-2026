@@ -130,9 +130,9 @@ const data = [
                 mapUrl: "https://maps.google.com/?q=Arashiyama+Yusai+tei+Kyoto",
                 image: "./assets/images/yusai-tei.png"
               }),
-              createEvent("Чайная церемония"),{
+              createEvent("Чайная церемония", {
                 image: "./assets/images/tea.png"
-              }
+              })
             ]
           },
           {
