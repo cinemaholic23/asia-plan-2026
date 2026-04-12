@@ -209,9 +209,13 @@ const data = [
           ]
         },
         {
-          day: "2 мая",
-          events: []
-        }
+  day: "2 мая",
+  events: [
+    createEvent("Синкансэн в Осаку", {
+      mapUrl: "https://maps.google.com/?q=Tokyo+Station+Shinkansen"
+    })
+  ]
+}
       ]
     }
   ]
