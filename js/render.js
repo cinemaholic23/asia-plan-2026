@@ -32,8 +32,6 @@ function renderEvent(event) {
         <div class="event-text">${event.title}</div>
       </div>
 
-      ${isBirthday ? `<div class="birthday-confetti" data-confetti></div>` : ""}
-
       ${event.mapUrl ? `
         <div class="event-chevron">
           <svg width="18" height="18" viewBox="0 0 24 24">
