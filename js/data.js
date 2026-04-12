@@ -38,7 +38,7 @@ const data = [
       {
         day: "21 апр",
         events: [
-          createEvent("Канатная дорога Ngong Ping 360", {
+          createEvent("Канатная дорога Ngong Ping", {
             image: "./assets/images/cable-cars.png"
           }),
           createEvent("Монастырь По Лин", {
