@@ -153,6 +153,14 @@ const data = [
             })
           ]
         }
+        {
+  day: "28 апр",
+  events: [
+    createEvent("Синкансэн в Токио", {
+      mapUrl: "https://maps.google.com/?q=Kyoto+Station+Shinkansen"
+    })
+  ]
+}
       ]
     }
   ]
