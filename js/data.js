@@ -72,7 +72,8 @@ const data = [
       day: "22 апр",
       events: [
         createEvent("Квартал Дотонбори", {
-          mapUrl: "https://maps.google.com/?q=Dotonbori+Osaka"
+          mapUrl: "https://maps.google.com/?q=Dotonbori+Osaka",
+          image: "./assets/images/dotonbori.png"
         })
       ]
     },
