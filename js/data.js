@@ -152,7 +152,8 @@ const data = [
             day: "27 апр",
             events: [
               createEvent("Серебряный павильон Ginkakuji", {
-                mapUrl: "https://maps.google.com/?q=Ginkakuji+Temple+Kyoto"
+                mapUrl: "https://maps.google.com/?q=Ginkakuji+Temple+Kyoto",
+                image: "./assets/images/ginkakuji.png"
               }),
               createEvent("Золотой павильон Kinkakuji", {
                 mapUrl: "https://maps.google.com/?q=Kinkakuji+Temple+Kyoto"
