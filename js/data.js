@@ -152,7 +152,7 @@ const data = [
               mapUrl: "https://maps.google.com/?q=Kinkakuji+Temple+Kyoto"
             })
           ]
-        }
+        },
         {
   day: "28 апр",
   events: [
