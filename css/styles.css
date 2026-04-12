@@ -248,26 +248,19 @@ a.event-card-link:active {
 }
 
 /* === HERO BLOCK === */
+/* === HERO FINAL (override) === */
 
-/* === HERO BLOCK === */
+/* убираем старые эффекты hero */
+.hero::before,
+.hero::after {
+  content: none !important;
+}
 
+/* чистый hero без градиентов */
 .hero {
   position: relative;
-  isolation: isolate;
-  overflow: hidden;
-
-  /* выходим в края контейнера, чтобы не было боковых стыков */
-  margin: calc(var(--space-6) * -1) calc(var(--space-6) * -1) 0;
   padding: 96px 24px 72px;
-
-  /* мягкая подложка без шва снизу */
-  background:
-    linear-gradient(
-      to bottom,
-      rgba(255, 214, 153, 0.16) 0%,
-      rgba(250, 250, 250, 0.82) 58%,
-      rgba(250, 250, 250, 1) 100%
-    );
+  background: none !important;
 }
 
 .hero-inner {
@@ -287,7 +280,7 @@ a.event-card-link:active {
   letter-spacing: -0.04em;
   color: var(--color-text);
   text-wrap: balance;
-  text-shadow: 0 8px 30px rgba(255, 140, 60, 0.10);
+  text-shadow: 0 8px 30px rgba(255, 140, 60, 0.08);
 }
 
 .hero-subtitle {
@@ -298,60 +291,41 @@ a.event-card-link:active {
   text-wrap: balance;
 }
 
-/* большой теплый glow */
-.hero::before {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  pointer-events: none;
-
-  /* выносим сильно за границы, чтобы не было боковых швов */
-  left: -18%;
-  right: -18%;
-  top: -180px;
-  height: 520px;
-
-  background:
-    radial-gradient(
-      ellipse at center top,
-      rgba(255, 96, 0, 0.24) 0%,
-      rgba(255, 166, 0, 0.20) 24%,
-      rgba(255, 210, 110, 0.12) 46%,
-      rgba(250, 250, 250, 0) 78%
-    );
-  filter: blur(10px);
+/* глобальное свечение (вне hero) */
+body {
+  position: relative;
 }
 
-/* второй более деликатный слой для "apple style" глубины */
-.hero::after {
+body::before {
   content: "";
-  position: absolute;
-  z-index: 0;
+  position: fixed;
+  top: -220px;
+  right: -220px;
+  width: 760px;
+  height: 760px;
   pointer-events: none;
-
-  left: -12%;
-  right: -12%;
-  top: -120px;
-  height: 420px;
-
+  z-index: 0;
+  border-radius: 50%;
   background:
     radial-gradient(
-      circle at 18% 18%,
-      rgba(255, 120, 80, 0.12) 0%,
-      rgba(255, 170, 120, 0.07) 18%,
-      rgba(250, 250, 250, 0) 44%
-    ),
-    radial-gradient(
-      circle at 82% 12%,
-      rgba(255, 196, 0, 0.10) 0%,
-      rgba(250, 250, 250, 0) 36%
+      circle,
+      rgba(255, 96, 0, 0.22) 0%,
+      rgba(255, 166, 0, 0.16) 28%,
+      rgba(255, 210, 110, 0.10) 48%,
+      rgba(250, 250, 250, 0) 74%
     );
-  filter: blur(8px);
+  filter: blur(22px);
 }
 
+/* контент выше свечения */
+.page {
+  position: relative;
+  z-index: 1;
+}
+
+/* мобилка */
 @media (max-width: 768px) {
   .hero {
-    margin: calc(var(--space-6) * -1) calc(var(--space-6) * -1) 0;
     padding: 72px 20px 52px;
   }
 
@@ -365,17 +339,10 @@ a.event-card-link:active {
     font-size: var(--font-sm);
   }
 
-  .hero::before {
-    left: -28%;
-    right: -28%;
-    top: -150px;
-    height: 420px;
-  }
-
-  .hero::after {
-    left: -22%;
-    right: -22%;
-    top: -110px;
-    height: 340px;
+  body::before {
+    top: -180px;
+    right: -260px;
+    width: 620px;
+    height: 620px;
   }
 }
