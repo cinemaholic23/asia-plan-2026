@@ -96,6 +96,7 @@ function initBirthdayConfetti() {
   });
 }
 
-initBirthdayConfetti();
-
-render();
+document.addEventListener("DOMContentLoaded", () => {
+  render();
+  initBirthdayConfetti();
+});
