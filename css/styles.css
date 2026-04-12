@@ -279,3 +279,19 @@ a.event-card-link:active {
     z-index: 2;
   }
 }
+
+#global-confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  overflow: visible;
+}
+
+.global-confetti-burst {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
