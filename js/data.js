@@ -41,7 +41,7 @@ const data = [
           createEvent("Канатная дорога Ngong Ping", {
             image: "./assets/images/cable-cars.png"
           }),
-          createEvent("Монастырь По Лин", {
+          createEvent("Монастырь Po Lin", {
             mapUrl: "https://maps.google.com/?q=Po+Lin+Monastery+Hong+Kong",
             image: "./assets/images/po-lin-monastery.png"
           }),
