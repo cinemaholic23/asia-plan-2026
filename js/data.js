@@ -237,7 +237,7 @@ const data = [
             createEvent("Замок в Осаке", {
               mapUrl: "https://www.google.com/maps/search/?api=1&query=Osaka+Castle"
             }),
-            createEvent("Колесо обозрения HEP Five", {
+            createEvent("Колесо обозрения", {
               mapUrl: "https://www.google.com/maps/search/?api=1&query=HEP+Five+Ferris+Wheel+Osaka"
             })
           ]
@@ -245,7 +245,7 @@ const data = [
         {
           day: "3 мая",
           events: [
-            createEvent("Самолёт домой через Вьетнам", {
+            createEvent("Вылет во Вьетнам", {
               mapUrl: "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport"
             })
           ]
