@@ -19,16 +19,21 @@ function renderHotel(hotel) {
 }
 
 function renderEvent(event) {
+  const isBirthday = event.title === "Отмечаем день рождения";
+
   const thumb = event.image
     ? `<img src="${event.image}" class="event-thumb" />`
     : `<div class="event-thumb">${event.icon}</div>`;
 
   const content = `
-    <div class="event-card ${event.mapUrl ? "event-card--link" : ""}">
+    <div class="event-card ${event.mapUrl ? "event-card--link" : ""} ${isBirthday ? "event-card--birthday" : ""}">
       <div class="event-main">
         ${thumb}
         <div class="event-text">${event.title}</div>
       </div>
+
+      ${isBirthday ? `<div class="birthday-confetti" data-confetti></div>` : ""}
+
       ${event.mapUrl ? `
         <div class="event-chevron">
           <svg width="18" height="18" viewBox="0 0 24 24">
@@ -75,5 +80,22 @@ function renderCity(block) {
 function render() {
   app.innerHTML = data.map(renderCity).join("");
 }
+
+function initBirthdayConfetti() {
+  const isMobile = window.innerWidth <= 768;
+  if (!isMobile || typeof lottie === "undefined") return;
+
+  document.querySelectorAll("[data-confetti]").forEach((node) => {
+    lottie.loadAnimation({
+      container: node,
+      renderer: "svg",
+      loop: true,
+      autoplay: true,
+      path: "./assets/lottie/confetti.json"
+    });
+  });
+}
+
+initBirthdayConfetti();
 
 render();
