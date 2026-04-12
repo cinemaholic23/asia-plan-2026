@@ -4,7 +4,7 @@ const data = [
     hotels: [
       {
         hotel: "The Arca",
-        date: "19–22 апр",
+        date: "19 – 22 апр",
         address: "43 Heung Yip Rd, Wong Chuk Hang, Hong Kong",
         image: "https://ak-d.tripcdn.com/images/0226012000a8yuogdC202_R_600_400_R5.jpg",
         days: [
@@ -71,7 +71,7 @@ const data = [
     hotels: [
       {
         hotel: "Домик в Осаке",
-        date: "22–24 апр",
+        date: "22 – 24 апр",
         address: "3-chōme-11 Ōyodonaka, Kita Ward, Osaka, 531-0076, Япония",
         image: "https://a0.muscache.com/im/pictures/hosting/Hosting-1592566570951047198/original/b700d425-275f-4556-a4eb-6f2c7a7b198d.jpeg?im_w=720",
         days: [
@@ -103,7 +103,7 @@ const data = [
     hotels: [
       {
         hotel: "Таунхаус",
-        date: "24 апр",
+        date: "24 – 25 апр",
         address: "Fukudenjichō, 60-4",
         image: "https://a0.muscache.com/im/pictures/hosting/Hosting-1632299912004072885/original/f138ec43-ff66-4076-950f-94eed860f38e.jpeg?im_w=1200",
         days: [
@@ -117,7 +117,7 @@ const data = [
       },
       {
         hotel: "hotel androoms Kyoto Shichijo",
-        date: "25–27 апр",
+        date: "25 – 28 апр",
         address: "730 Ebisunocho, Shimogyo Ward",
         image: "https://ak-d.tripcdn.com/images/0221a12000ar4nd1k3E0E_Z_320_220_R5_D.jpg",
         days: [
