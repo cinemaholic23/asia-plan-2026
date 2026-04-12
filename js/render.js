@@ -88,6 +88,4 @@ function render() {
   app.innerHTML = data.map(renderCity).join("");
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  render();
-});
+render();
