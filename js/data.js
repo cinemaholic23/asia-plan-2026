@@ -127,7 +127,8 @@ const data = [
             day: "25 апр",
             events: [
               createEvent("Галерея Arashiyama Yusai-tei", {
-                mapUrl: "https://maps.google.com/?q=Arashiyama+Yusai+tei+Kyoto"
+                mapUrl: "https://maps.google.com/?q=Arashiyama+Yusai+tei+Kyoto",
+                image: "./assets/images/yusai-tei.png"
               }),
               createEvent("Чайная церемония")
             ]
