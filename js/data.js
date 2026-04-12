@@ -221,4 +221,36 @@ const data = [
       }
     ]
   }
-];
+,
+{
+  city: "Осака",
+  hotels: [
+    {
+      hotel: "THE LIVELY OSAKA HONMACHI",
+      date: "2 – 3 мая",
+      address: "1 Chome-5-11 Minamihonmachi, Chuo Ward",
+      image: "https://ak-d.tripcdn.com/images/2002190000016c970701A_W_1280_853_R5.jpg?proc=watermark/image_trip1,l_ne,x_16,y_16,w_67,h_16;digimark/t_image,logo_tripbinary;ignoredefaultwm,1A8F",
+      days: [
+        {
+          day: "2 мая",
+          events: [
+            createEvent("Замок в Осаке", {
+              mapUrl: "https://www.google.com/maps/search/?api=1&query=Osaka+Castle"
+            }),
+            createEvent("Колесо обозрения HEP Five", {
+              mapUrl: "https://www.google.com/maps/search/?api=1&query=HEP+Five+Ferris+Wheel+Osaka"
+            })
+          ]
+        },
+        {
+          day: "3 мая",
+          events: [
+            createEvent("Самолёт домой через Вьетнам", {
+              mapUrl: "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport"
+            })
+          ]
+        }
+      ]
+    }
+  ]
+}];
