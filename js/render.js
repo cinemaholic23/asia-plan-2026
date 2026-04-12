@@ -1,6 +1,4 @@
 const app = document.getElementById("app");
-let birthdayConfettiAnimation = null;
-let confettiResizeTimer = null;
 
 function renderHotel(hotel) {
   return `
@@ -23,14 +21,12 @@ function renderHotel(hotel) {
 }
 
 function renderEvent(event) {
-  const isBirthday = event.title === "Отмечаем день рождения";
-
   const thumb = event.image
     ? `<img src="${event.image}" class="event-thumb" alt="${event.title}" />`
     : `<div class="event-thumb">${event.icon || ""}</div>`;
 
   const content = `
-    <div class="event-card ${event.mapUrl ? "event-card--link" : ""} ${isBirthday ? "event-card--birthday" : ""}">
+    <div class="event-card ${event.mapUrl ? "event-card--link" : ""}">
       <div class="event-main">
         ${thumb}
         <div class="event-text">${event.title}</div>
@@ -92,84 +88,6 @@ function render() {
   app.innerHTML = data.map(renderCity).join("");
 }
 
-function destroyBirthdayConfetti() {
-  if (birthdayConfettiAnimation) {
-    birthdayConfettiAnimation.destroy();
-    birthdayConfettiAnimation = null;
-  }
-
-  const overlay = document.getElementById("global-confetti");
-  if (overlay) {
-    overlay.innerHTML = "";
-  }
-}
-
-function initBirthdayConfetti() {
-  const isMobile = window.innerWidth <= 768;
-  const overlay = document.getElementById("global-confetti");
-  const birthdayCard = document.querySelector(".event-card--birthday");
-
-  destroyBirthdayConfetti();
-
-  if (!isMobile || typeof lottie === "undefined" || !overlay || !birthdayCard) {
-    return;
-  }
-
-  const rect = birthdayCard.getBoundingClientRect();
-  const burst = document.createElement("div");
-  burst.className = "global-confetti-burst";
-
-  burst.style.left = `${rect.left + rect.width / 2}px`;
-  burst.style.top = `${rect.top + rect.height / 2}px`;
-
-  overlay.appendChild(burst);
-
-  birthdayConfettiAnimation = lottie.loadAnimation({
-    container: burst,
-    renderer: "svg",
-    loop: true,
-    autoplay: true,
-    path: "./assets/lottie/confetti.json",
-    rendererSettings: {
-      preserveAspectRatio: "xMidYMid slice",
-    },
-  });
-}
-
-function scheduleBirthdayConfettiInit() {
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      initBirthdayConfetti();
-    });
-  });
-}
-
-function mountApp() {
+document.addEventListener("DOMContentLoaded", () => {
   render();
-  scheduleBirthdayConfettiInit();
-}
-
-mountApp();
-
-window.addEventListener("load", () => {
-  scheduleBirthdayConfettiInit();
-});
-
-window.addEventListener("resize", () => {
-  clearTimeout(confettiResizeTimer);
-  confettiResizeTimer = setTimeout(() => {
-    initBirthdayConfetti();
-  }, 150);
-});
-
-window.addEventListener("orientationchange", () => {
-  setTimeout(() => {
-    initBirthdayConfetti();
-  }, 250);
-});
-
-window.addEventListener("pageshow", () => {
-  setTimeout(() => {
-    initBirthdayConfetti();
-  }, 100);
 });
