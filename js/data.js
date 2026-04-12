@@ -5,7 +5,7 @@ const data = [
       {
         hotel: "The Arca",
         date: "19 – 22 апр",
-        address: "43 Heung Yip Rd, Wong Chuk Hang, Hong Kong",
+        address: "43 Heung Yip Rd, Wong Chuk Hang",
         image: "https://ak-d.tripcdn.com/images/0226012000a8yuogdC202_R_600_400_R5.jpg",
         days: [
           {
@@ -72,7 +72,7 @@ const data = [
       {
         hotel: "Домик в Осаке",
         date: "22 – 24 апр",
-        address: "3-chōme-11 Ōyodonaka, Kita Ward, Osaka, 531-0076, Япония",
+        address: "3-chōme-11 Ōyodonaka",
         image: "https://a0.muscache.com/im/pictures/hosting/Hosting-1592566570951047198/original/b700d425-275f-4556-a4eb-6f2c7a7b198d.jpeg?im_w=720",
         days: [
           {
