@@ -143,7 +143,8 @@ const data = [
                 image: "./assets/images/saihoji.png"
               }),
               createEvent("Музей teamLab", {
-                mapUrl: "https://maps.google.com/?q=teamLab+Kyoto"
+                mapUrl: "https://maps.google.com/?q=teamLab+Kyoto",
+                image: "./assets/images/teamLab.png"
               })
             ]
           },
