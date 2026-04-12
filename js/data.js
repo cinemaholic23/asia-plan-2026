@@ -139,7 +139,8 @@ const data = [
             day: "26 апр",
             events: [
               createEvent("Сад мхов Saihoji", {
-                mapUrl: "https://maps.google.com/?q=Saihoji+Temple+Kyoto"
+                mapUrl: "https://maps.google.com/?q=Saihoji+Temple+Kyoto",
+                image: "./assets/images/saihoji.png"
               }),
               createEvent("Музей teamLab", {
                 mapUrl: "https://maps.google.com/?q=teamLab+Kyoto"
