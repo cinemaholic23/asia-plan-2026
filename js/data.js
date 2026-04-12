@@ -81,7 +81,8 @@ const data = [
       day: "23 апр",
       events: [
         createEvent("Поездка в Нару", {
-          mapUrl: "https://maps.google.com/?q=Nara+Japan"
+          mapUrl: "https://maps.google.com/?q=Nara+Japan",
+          image: "./assets/images/nara.png
         })
       ]
     }
