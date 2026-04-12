@@ -119,34 +119,41 @@ const data = [
         ]
       },
       {
-        hotel: "hotel androoms Kyoto Shichijo",
-        date: "25 – 28 апр",
-        address: "730 Ebisunocho, Shimogyo Ward",
-        image: "https://ak-d.tripcdn.com/images/0221a12000ar4nd1k3E0E_Z_320_220_R5_D.jpg",
-        days: [
-          {
-            day: "25 апр",
-            events: [
-              createEvent("Галерея Arashiyama Yusai-tei"),
-              createEvent("Чайная церемония")
-            ]
-          },
-          {
-            day: "26 апр",
-            events: [
-              createEvent("Сад мхов Saihoji"),
-              createEvent("Музей teamLab")
-            ]
-          },
-          {
-            day: "27 апр",
-            events: [
-              createEvent("Серебряный павильон Ginkakuji"),
-              createEvent("Золотой павильон Kinkakuji")
-            ]
-          }
-        ]
-      }
-    ]
-  }
-];
+hotel: "hotel androoms Kyoto Shichijo",
+date: "25 – 28 апр",
+address: "730 Ebisunocho, Shimogyo Ward",
+image: "https://ak-d.tripcdn.com/images/0221a12000ar4nd1k3E0E_Z_320_220_R5_D.jpg",
+days: [
+{
+day: "25 апр",
+events: [
+createEvent("Галерея Arashiyama Yusai-tei", {
+mapUrl: "https://maps.google.com/?q=Arashiyama+Yusai+tei+Kyoto"
+}),
+createEvent("Чайная церемония")
+]
+},
+{
+day: "26 апр",
+events: [
+createEvent("Сад мхов Saihoji", {
+mapUrl: "https://maps.google.com/?q=Saihoji+Temple+Kyoto"
+}),
+createEvent("Музей teamLab", {
+mapUrl: "https://maps.google.com/?q=teamLab+Kyoto"
+})
+]
+},
+{
+day: "27 апр",
+events: [
+createEvent("Серебряный павильон Ginkakuji", {
+mapUrl: "https://maps.google.com/?q=Ginkakuji+Temple+Kyoto"
+}),
+createEvent("Золотой павильон Kinkakuji", {
+mapUrl: "https://maps.google.com/?q=Kinkakuji+Temple+Kyoto"
+})
+]
+}
+]
+}
