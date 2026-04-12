@@ -60,5 +60,30 @@ const data = [
         ]
       }
     ]
-  }
+  },
+{
+  city: "Осака",
+  hotel: "Домик в Осаке",
+  date: "22–24 апр",
+  address: "3-chōme-11 Ōyodonaka, Kita Ward, Osaka, 531-0076, Япония",
+  image: "https://a0.muscache.com/im/pictures/hosting/Hosting-1592566570951047198/original/b700d425-275f-4556-a4eb-6f2c7a7b198d.jpeg?im_w=720",
+  days: [
+    {
+      day: "22 апр",
+      events: [
+        createEvent("Квартал Дотонбори", {
+          mapUrl: "https://maps.google.com/?q=Dotonbori+Osaka"
+        })
+      ]
+    },
+    {
+      day: "23 апр",
+      events: [
+        createEvent("Поездка в Нару", {
+          mapUrl: "https://maps.google.com/?q=Nara+Japan"
+        })
+      ]
+    }
+  ]
+}
 ];
