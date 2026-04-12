@@ -194,7 +194,7 @@ const data = [
         {
           day: "30 апр",
           events: [
-            createEvent("Shibuya Sky", {
+            createEvent("Смотровая Shibuya Sky", {
               mapUrl: "https://maps.google.com/?q=Shibuya+Sky+Tokyo"
             }),
             createEvent("Шоппинг")
