@@ -298,9 +298,9 @@ body {
 
 body::before {
   content: "";
-  position: fixed;
-  top: -220px;
-  right: -220px;
+  position: absolute;
+  top: -320px;
+  right: -320px;
   width: 760px;
   height: 760px;
   pointer-events: none;
