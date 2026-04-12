@@ -246,3 +246,70 @@ a.event-card-link:active {
     gap: var(--space-2);
   }
 }
+
+/* === HERO BLOCK === */
+
+.hero {
+  position: relative;
+  padding: 80px 24px 56px;
+  overflow: hidden;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-title {
+  margin: 0;
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+  margin: 16px 0 0;
+  font-size: var(--font-md);
+  color: var(--color-muted);
+}
+
+/* Градиенты (основной + дополнительный) */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(255, 80, 0, 0.38) 0%,
+      rgba(255, 170, 0, 0.28) 25%,
+      rgba(255, 220, 120, 0.18) 45%,
+      transparent 70%
+    ),
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 120, 80, 0.18) 0%,
+      transparent 40%
+    );
+  pointer-events: none;
+}
+
+/* Немного “дорогого” текста */
+.hero-title {
+  text-shadow: 0 2px 12px rgba(255, 120, 0, 0.12);
+}
+
+/* Мобилка */
+@media (max-width: 768px) {
+  .hero {
+    padding: 56px 20px 40px;
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-sm);
+  }
+}
