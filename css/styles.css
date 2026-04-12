@@ -267,8 +267,8 @@ a.event-card-link:active {
 
 .global-confetti-burst {
   position: absolute;
-  width: 220px;
-  height: 220px;
+  width: 100vw;
+  height: 100vw;
   transform: translate(-50%, -50%);
   pointer-events: none;
 }
