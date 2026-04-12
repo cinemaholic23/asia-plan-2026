@@ -85,14 +85,31 @@ function initBirthdayConfetti() {
   const isMobile = window.innerWidth <= 768;
   if (!isMobile || typeof lottie === "undefined") return;
 
-  document.querySelectorAll("[data-confetti]").forEach((node) => {
-    lottie.loadAnimation({
-      container: node,
-      renderer: "svg",
-      loop: true,
-      autoplay: true,
-      path: "./assets/lottie/confetti.json"
-    });
+  const overlay = document.getElementById("global-confetti");
+  const birthdayCard = document.querySelector(".event-card--birthday");
+
+  if (!overlay || !birthdayCard) return;
+
+  const rect = birthdayCard.getBoundingClientRect();
+
+  const burst = document.createElement("div");
+  burst.className = "global-confetti-burst";
+
+  burst.style.left = `${rect.left + rect.width / 2}px`;
+  burst.style.top = `${rect.top + rect.height / 2}px`;
+
+  overlay.innerHTML = "";
+  overlay.appendChild(burst);
+
+  lottie.loadAnimation({
+    container: burst,
+    renderer: "svg",
+    loop: true,
+    autoplay: true,
+    path: "./assets/lottie/confetti.json",
+    rendererSettings: {
+      preserveAspectRatio: "xMidYMid meet"
+    }
   });
 }
 
