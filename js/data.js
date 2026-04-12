@@ -110,7 +110,10 @@ const data = [
           {
             day: "24 апр",
             events: [
-              createEvent("Отмечаем день рождения")
+              createEvent("Отмечаем день рождения",
+                         {
+                image: "./assets/images/sushi.png"
+              })
             ]
           }
         ]
