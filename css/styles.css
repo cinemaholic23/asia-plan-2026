@@ -256,19 +256,3 @@ a.event-card-link:active {
     gap: var(--space-2);
   }
 }
-
-#global-confetti {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 9999;
-  overflow: visible;
-}
-
-.global-confetti-burst {
-  position: absolute;
-  width: 100vw;
-  height: 100vw;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-}
