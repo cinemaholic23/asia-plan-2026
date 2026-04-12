@@ -106,7 +106,7 @@ function initBirthdayConfetti() {
     autoplay: true,
     path: "./assets/lottie/confetti.json",
     rendererSettings: {
-      preserveAspectRatio: "xMidYMid meet"
+      preserveAspectRatio: "xMidYMid slice"
     }
   });
 }
